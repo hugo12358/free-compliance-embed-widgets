@@ -2,6 +2,12 @@
 
 Six free, chromeless, **zero-tracking** (`no cookies`, `no analytics`, `no login`) interactive micro-widgets hosted on EU Frankfurt infrastructure (`kovatoolsstudio.com/embed/*`). Drop any widget into your blog, docs, or internal wiki with a single `<iframe>` tag.
 
+### ▶ Watch the 37s Live Demo (Invoice PDF → Live-Formula Excel & EU VAT / XRechnung Audit)
+
+[![Watch KovaTools Studio 37s Demo on YouTube](https://img.youtube.com/vi/iQrOHe85TG4/hqdefault.jpg)](https://www.youtube.com/watch?v=iQrOHe85TG4)
+
+- **Test the Instant Invoice Sample (No Login)**: https://kovatoolsstudio.com/invoice-auditor?autorun=sample&utm_source=github&utm_medium=readme&utm_campaign=embed_widgets
+
 ---
 
 ## Live Widgets & One-Line Embed Snippets
